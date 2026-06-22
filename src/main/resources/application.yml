@@ -1,0 +1,9 @@
+server:
+  port: 8080
+
+request-interceptor:
+  log-sensitive-headers: ${LOG_SENSITIVE_HEADERS:true}
+
+logging:
+  level:
+    com.redhat.poc.requestinterceptor: INFO

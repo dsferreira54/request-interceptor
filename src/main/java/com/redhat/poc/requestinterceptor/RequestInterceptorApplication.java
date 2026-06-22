@@ -1,4 +1,4 @@
-package com.redhat.request_interceptor;
+package com.redhat.poc.requestinterceptor;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
